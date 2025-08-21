@@ -1,0 +1,521 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:ital,wght@0,200..800;1,200..800&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="css/detail.css">
+    <link rel="stylesheet" href="mediacss/detail-media.css">
+    <title>Detail Car Rent</title>
+</head>
+<body>
+    <div class="detail-layout">
+        <!-------------nav bar top------------->
+        <nav class="detail-bar-top">
+            <div class="detail-bar-top-logo">
+                <p class="detail-bar-top-logo-text">MORENT</p>
+            </div>
+            <div class="detail-searchbox">
+                <img src="img/search-normal.png" alt="search" class="detail-searchbox-img">
+                <input type="text" placeholder="Search something here">
+                <a href="nhap.html">
+                    <img src="img/filter.png" alt="filter-search" class="detail-searchbox-filter">
+                </a>
+            </div>
+            <div class="detail-top-row">
+                <div class="detail-menu-toggle">
+                    <img src="img/detail-menu.png" alt="menu" id="menuToggle">
+                </div>
+                <div class="detail-profil">
+                    <img src="img/Like.png" alt="Like" class="like">
+                    <img src="img/Notification.png" alt="Notification" class="Notification">
+                    <img src="img/Settings.png" alt="settings" class="settings">
+                    <img src="img/Profil.png" alt="Profil" class="Profil">
+                </div>                            
+            </div>
+            
+        </nav>
+        <!-------------content------------------->
+        <main class="detail-content">
+            <section class="detail-bar-side">
+                <div class="detail-TYPE">
+                    <p class="detail-font-sidebar">T Y P E</p>
+                    <div class="detail-TYPE-layout">
+                        <div class="sidebar-element">
+                            <div class="sidebar-tick-element"></div>
+                            <div class="sidebar-car-layout" style="width: 144px;height: 24px;">
+                                <div class="sidebar-car-element">Sport <span style="color: lightgray;">(10)</span></div>
+                            </div>                            
+                        </div>   
+                        <div class="sidebar-element">
+                            <div class="sidebar-tick-element"></div>
+                            <div class="sidebar-car-layout" style="width: 80px;height: 24px;">
+                                <div class="sidebar-car-element">SUV <span style="color: lightgray;">(12)</span></div>
+                            </div>                            
+                        </div>
+                        <div class="sidebar-element">
+                            <div class="sidebar-tick-element"></div>
+                            <div class="sidebar-car-layout" style="width: 88px;height: 24px;">
+                                <div class="sidebar-car-element">MPV <span style="color: lightgray;">(16)</span></div>
+                            </div>                            
+                        </div>
+                        <div class="sidebar-element">
+                            <div class="sidebar-tick-element"></div>
+                            <div class="sidebar-car-layout" style="width: 112px;height: 24px;">
+                                <div class="sidebar-car-element">Sedan <span style="color: lightgray;">(20)</span></div>
+                            </div>                            
+                        </div>
+                        <div class="sidebar-element">
+                            <div class="sidebar-tick-element"></div>
+                            <div class="sidebar-car-layout" style="width: 112px;height: 24px;">
+                                <div class="sidebar-car-element">Coupe <span style="color: lightgray;">(14)</span></div>
+                            </div>                            
+                        </div>
+                        <div class="sidebar-element">
+                            <div class="sidebar-tick-element"></div>
+                            <div class="sidebar-car-layout" style="height: 24px;">
+                                <div class="sidebar-car-element">Hatchback <span style="color: lightgray;">(14)</span></div>
+                            </div>                            
+                        </div>
+                    </div>
+                    
+                </div>
+                <div class="detail-CAPACITY">
+                    <p class="detail-font-sidebar">C A P A C I T Y</p>
+                    <div class="detail-TYPE-layout">
+                        <div class="sidebar-element">
+                            <div class="sidebar-tick-element"></div>
+                            <div class="sidebar-car-layout" style="width: 144px;height: 24px;">
+                                <div class="sidebar-car-element">2 Person <span style="color: lightgray;">(10)</span></div>
+                            </div>                            
+                        </div>   
+                        <div class="sidebar-element">
+                            <div class="sidebar-tick-element"></div>
+                            <div class="sidebar-car-layout" style="width: 127px;height: 24px;">
+                                <div class="sidebar-car-element">4 Person <span style="color: lightgray;">(14)</span></div>
+                            </div>                            
+                        </div>
+                        <div class="sidebar-element">
+                            <div class="sidebar-tick-element"></div>
+                            <div class="sidebar-car-layout" style="width: 120px;height: 24px;">
+                                <div class="sidebar-car-element">6 Person <span style="color: lightgray;">(12)</span></div>
+                            </div>                            
+                        </div>
+                        <div class="sidebar-element">
+                            <div class="sidebar-tick-element"></div>
+                            <div class="sidebar-car-layout" style="width: 144px;height: 24px;">
+                                <div class="sidebar-car-element">8 or More  <span style="color: lightgray;">(16)</span></div>
+                            </div>                            
+                        </div>
+                    </div>
+                </div>
+                <div class="detail-PRICE">
+                    <p class="detail-font-sidebar">P R I C E</p>
+                    <div class="detail-pricerange-layout">
+                        <div class="detail-range-wrapper">
+                            <input type="range" id="detail-range" min="0" max="100" value="50">
+                        </div>
+                        <div class="detail-pricerange-text">Max. $100.00</div>
+                    </div>
+                </div>
+            </section>
+            <section class="detail-main-content">
+                <div class="detail-content-info">
+                    <!--ảnh detail-->
+                    <div class="detail-car-img">
+                        <!--ảnh chính-->
+                     
+                            <img src="img/View.png" class="anh-main" id="mainCarImg" alt="Ảnh chính">
+                      
+                        <!--ảnh phụ-->
+                        <div class="car-img-modifier">
+                            <img src="img/view-1.png" class="thumb" alt="car1" loading="lazy">
+                            <img src="img/view-2.png" class="thumb" alt="car2" loading="lazy">
+                            <img src="img/view-3.png" class="thumb" alt="car3" loading="lazy">
+                        </div>
+                    </div>
+
+                    <div class="detail-car-info">
+                        <div class="nissan-phandau">
+                            <div class="car-name">
+                                <p class="Nissan">Nissan GT-R</p>
+                                <div class="rv-nissan">
+                                    <img src="img/rv-star.png" class="rv-star" alt="review star">
+                                    <p class="rv-440">440+ Reviewer</p>
+                                </div>
+                            </div>
+                            <img src="img/heart-red.png" class="detail-heart">
+                        </div>
+                        <div class="Nissan-rv">
+                            <p class="abc">
+                                NISMO has become the embodiment of Nissan's outstanding performance, inspired by the most unforgiving proving ground, the "race track".
+                            </p>
+                        </div>
+                        <div class="Nissan-Spesification">
+                            <div class="Spesification">
+                                <div class="Spesification-tren">
+                                    <p class="Spesification-text">Type Car</p>
+                                    <p class="Spesification-text" style="color: #596780; font-weight: 600;">Sport</p>
+                                </div>
+                                <div class="Spesification-duoi">
+                                    <p class="Spesification-text">Steering</p>
+                                    <p class="Spesification-text" style="color: #596780; font-weight: 600;">Manual</p>
+                                </div>
+                            </div>
+                            <div class="Spesification">
+                                <div class="Spesification-tren">
+                                    <p class="Spesification-text">Capacity</p>
+                                    <p class="Spesification-text" style="color: #596780; font-weight: 600;">2 Person</p>
+                                </div>
+                                <div class="Spesification-duoi">
+                                    <p class="Spesification-text">Gasoline</p>
+                                    <p class="Spesification-text" style="color: #596780; font-weight: 600;">70L</p>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="detail-phancuoi">
+                            <div class="detail-price">
+                                <p class="detail-price-tren">$80.00/ <span class="detail-price-duoi">days</span></p>
+                                <p class="detail-price-duoi" style="text-decoration: line-through;">$100.00</p>
+                            </div>
+                            <a href="payment.html" class="Rent-Now">
+                                <p class="detail-rent-now">Rent Now</p>
+                            </a>
+                        </div>
+                        
+                    </div>
+                </div>
+                <!--------------------------------------reviewer---------------------------------------------->
+                <div class="detail-review">
+                    <div class="detail-total-review">
+                        <p class="detail-total-review-text">Reviews</p>
+                        <div class="detail-rv-13">
+                            <p style="font: 700 14px 'Plus Jakarta Sans';width: 20px;height: 16px;color: white;">13</p>
+                        </div>
+                    </div>
+                    <div class="detail-review-layout">
+                        <div class="detail-reviewer">
+                            <img src="img/Profil.png" class="detail-profil-reviewer">
+                            <div class="detail-name-reviewer">
+                                <p class="detail-name-rv">Alex Stanton</p>
+                                <p class="detail-rv-CEO">CEO at Bukalapak</p>
+                            </div>
+                            <div class="detail-date-reviewer">
+                                <p class="detail-date-rv">21 July 2022</p>
+                                <img src="img/rv-star.png" class="detail-rv-star">
+                            </div>
+                        </div>
+                        <div class="detail-describe-reviewer">
+                            <p class="detail-describe-rv">
+                                We are very happy with the service from the MORENT App. Morent has a low price and also a large variety of cars with good and comfortable facilities. In addition, the service provided by the officers is also very friendly and very polite.
+                            </p>
+                        </div>
+                    </div>
+                    <div class="detail-review-layout">
+                        <div class="detail-reviewer">
+                            <img src="img/detail-prfil-nu.png" class="detail-profil-reviewer">
+                            <div class="detail-name-reviewer">
+                                <p class="detail-name-rv">Skylar Dias</p>
+                                <p class="detail-rv-CEO">CEO at Amazon</p>
+                            </div>
+                            <div class="detail-date-reviewer">
+                                <p class="detail-date-rv">20 July 2022</p>
+                                <img src="img/rv-star.png" class="detail-rv-star">
+                            </div>
+                        </div>
+                        <div class="detail-describe-reviewer">
+                            <p class="detail-describe-rv">
+                                We are greatly helped by the services of the MORENT Application. Morent has low prices and also a wide variety of cars with good and comfortable facilities. In addition, the service provided by the officers is also very friendly and very polite.
+                            </p>
+                        </div>
+                    </div>
+                    <div class="detail-showall">
+                        <p class="detail-showall-button-text">Show All</p>
+                        <img src="img/detail-arrowdown.png" class="detail-showall-button">
+                    </div>
+                </div>
+                <!---------------------------------------recent car----------------------------------->
+                <div class="detail-recent-layout">
+                    <div class="detail-recent">
+                        <div class="recent-car-text">
+                            <p class="detail-recent-text">Recent car</p>
+                        </div>
+                        <div class="recent-viewall">
+                            <p class="detail-recent-viewall">View All</p>
+                        </div>
+                    </div>
+                    <div class="detail-catalogue">
+                        <!------------------------car1-------------------------->
+                        <div class="detail-catalog">
+                            <div class="detail-catalog-dautren">
+                                <div class="detail-catalog-name">
+                                    <p class="detail-catalog-namecar">Koenigsegg</p>
+                                    <p class="detail-catalog-kind">Sport</p>
+                                </div>
+                                <img src="img/heart-red.png" style="width: 24px;height: 24px;">
+                            </div>
+                            <img src="img/image 7.png" class="detail-catalog-car-img">
+                            <div class="detail-catalog-spesification">
+                                <div class="detail-gas">
+                                    <img src="img/gas-station.png" class="detail-catalog-gas">
+                                    <p class="detail-catalog-gas-text">90L</p> 
+                                </div>
+                                <div class="detail-car">
+                                    <img src="img/Car.png" class="detail-catalog-gas">
+                                    <p class="detail-catalog-car-text">Manual</p>
+                                </div>    
+                                <div class="detail-people">
+                                    <img src="img/profile-2user.png" class="detail-catalog-gas">
+                                    <p class="detail-catalog-profile-text">2 People</p>
+                                </div>     
+                            </div>
+                            <div class="detail-catalog-duoi">
+                                <div class="detail-catalog-price">
+                                    <p class="detail-catalog-price-chinh">$99.00/ <span class="detail-catalog-price-phu">day</span></p>
+                                </div>
+                                <a href="payment.html" class="detail-catalog-button">
+                                    <p class="detail-catalog-button-text">Rent Now</p>
+                                </a>
+                            </div>
+                        </div>
+                        <!----------------------car 2----------------------------->
+                        <div class="detail-catalog">
+                            <div class="detail-catalog-dautren">
+                                <div class="detail-catalog-name">
+                                    <p class="detail-catalog-namecar">Nissan GT-R</p>
+                                    <p class="detail-catalog-kind">Sport</p>
+                                </div>
+                                <img src="img/heart-red.png" style="width: 24px;height: 24px;">
+                            </div>
+                            <img src="img/image 8.png" class="detail-catalog-car-img">
+                            <div class="detail-catalog-spesification">
+                                <div class="detail-gas">
+                                    <img src="img/gas-station.png" style="width: 24px;height: 24px;">
+                                    <p class="detail-catalog-gas-text">80L</p> 
+                                </div>
+                                <div class="detail-car">
+                                    <img src="img/Car.png" style="width: 24px;height: 24px;">
+                                    <p class="detail-catalog-car-text">Manual</p>
+                                </div>    
+                                <div class="detail-people">
+                                    <img src="img/profile-2user.png" style="width: 24px;height: 24px;">
+                                    <p class="detail-catalog-profile-text">2 People</p>
+                                </div>     
+                            </div>
+                            <div class="detail-catalog-duoi">
+                                <div class="detail-catalog-price">
+                                    <p class="detail-catalog-price-chinh">$80.00/ <span class="detail-catalog-price-phu">day</span></p>
+                                    <p class="detail-catalog-duoi-gach">$100.00</p>
+                                </div>
+                                <a href="payment.html" class="detail-catalog-button">
+                                    <p class="detail-catalog-button-text">Rent Now</p>
+                                </a>
+                            </div>
+                        </div>
+                        <!------------------------------car 3--------------------------->
+                        <div class="detail-catalog">
+                            <div class="detail-catalog-dautren">
+                                <div class="detail-catalog-name">
+                                    <p class="detail-catalog-namecar">Rolls-Royce</p>
+                                    <p class="detail-catalog-kind">Sport</p>
+                                </div>
+                                <img src="img/heart-red.png" style="width: 24px;height: 24px;">
+                            </div>
+                            <img src="img/image 8.png" class="detail-catalog-car-img">
+                            <div class="detail-catalog-spesification">
+                                <div class="detail-gas">
+                                    <img src="img/gas-station.png" style="width: 24px;height: 24px;">
+                                    <p class="detail-catalog-gas-text">70L</p> 
+                                </div>
+                                <div class="detail-car">
+                                    <img src="img/Car.png" style="width: 24px;height: 24px;">
+                                    <p class="detail-catalog-car-text">Manual</p>
+                                </div>    
+                                <div class="detail-people">
+                                    <img src="img/profile-2user.png" style="width: 24px;height: 24px;">
+                                    <p class="detail-catalog-profile-text">4 People</p>
+                                </div>     
+                            </div>
+                            <div class="detail-catalog-duoi">
+                                <div class="detail-catalog-price">
+                                    <p class="detail-catalog-price-chinh">$96.00/ <span class="detail-catalog-price-phu">day</span></p>
+                                </div>
+                                <a href="payment.html" class="detail-catalog-button">
+                                    <p class="detail-catalog-button-text">Rent Now</p>
+                                </a>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <!----------------------------------recommendation car------------------------------------>
+                <div class="detail-recommendation-layout">
+                    <div class="detail-recommendation">
+                        <div class="detail-recommendation-car">
+                            <p class="detail-recommendation-text">Recomendation Car</p>
+                        </div>
+                        <div class="recent-viewall">
+                            <p class="detail-recent-viewall">View All</p>
+                        </div>
+                    </div>
+
+                    <div class="detail-catalogue">
+                        <!------------------------car1-------------------------->
+                        <div class="detail-catalog">
+                            <div class="detail-catalog-dautren">
+                                <div class="detail-catalog-name">
+                                    <p class="detail-catalog-namecar">All New Rush</p>
+                                    <p class="detail-catalog-kind">SUV</p>
+                                </div>
+                                <img src="img/heart-red.png" style="width: 24px;height: 24px;">
+                            </div>
+                            <img src="img/Car-Catalog1-Recomen1.png" class="detail-catalog-car-img">
+                            <div class="detail-catalog-spesification">
+                                <div class="detail-gas">
+                                    <img src="img/gas-station.png" class="detail-catalog-gas">
+                                    <p class="detail-catalog-gas-text">70L</p> 
+                                </div>
+                                <div class="detail-car">
+                                    <img src="img/Car.png" class="detail-catalog-gas">
+                                    <p class="detail-catalog-car-text">Manual</p>
+                                </div>    
+                                <div class="detail-people">
+                                    <img src="img/profile-2user.png" class="detail-catalog-gas">
+                                    <p class="detail-catalog-profile-text">6 People</p>
+                                </div>     
+                            </div>
+                            <div class="detail-catalog-duoi">
+                                <div class="detail-catalog-price">
+                                    <p class="detail-catalog-price-chinh">$72.00/ <span class="detail-catalog-price-phu">day</span></p>
+                                    <p class="detail-catalog-duoi-gach">$80.00</p>
+                                </div>
+                                <a href="payment.html" class="detail-catalog-button">
+                                    <p class="detail-catalog-button-text">Rent Now</p>
+                                </a>
+                            </div>
+                        </div>
+                        <!----------------------car 2----------------------------->
+                        <div class="detail-catalog">
+                            <div class="detail-catalog-dautren">
+                                <div class="detail-catalog-name">
+                                    <p class="detail-catalog-namecar">CR-V</p>
+                                    <p class="detail-catalog-kind">SUV</p>
+                                </div>
+                                <img src="img/heart-red.png" style="width: 24px;height: 24px;">
+                            </div>
+                            <img src="img/Car-Catalog2-Recomen1.png" class="detail-catalog-car-img">
+                            <div class="detail-catalog-spesification">
+                                <div class="detail-gas">
+                                    <img src="img/gas-station.png" class="detail-catalog-gas">
+                                    <p class="detail-catalog-gas-text">80L</p> 
+                                </div>
+                                <div class="detail-car">
+                                    <img src="img/Car.png" class="detail-catalog-gas">
+                                    <p class="detail-catalog-car-text">Manual</p>
+                                </div>    
+                                <div class="detail-people">
+                                    <img src="img/profile-2user.png" class="detail-catalog-gas">
+                                    <p class="detail-catalog-profile-text">6 People</p>
+                                </div>     
+                            </div>
+                            <div class="detail-catalog-duoi">
+                                <div class="detail-catalog-price">
+                                    <p class="detail-catalog-price-chinh">$80.00/ <span class="detail-catalog-price-phu">day</span></p>
+                                </div>
+                                <a href="payment.html" class="detail-catalog-button">
+                                    <p class="detail-catalog-button-text">Rent Now</p>
+                                </a>
+                            </div>
+                        </div>
+                        <!------------------------------car 3--------------------------->
+                        <div class="detail-catalog">
+                            <div class="detail-catalog-dautren">
+                                <div class="detail-catalog-name" style="width: 140px;">
+                                    <p class="detail-catalog-namecar" style="width: 140px;">All New Terios</p>
+                                    <p class="detail-catalog-kind">SUV</p>
+                                </div>
+                                <img src="img/heart-red.png" style="width: 24px;height: 24px;">
+                            </div>
+                            <img src="img/Car-Catalog3-Recomen1.png" class="detail-catalog-car-img" >
+                            <div class="detail-catalog-spesification">
+                                <div class="detail-gas">
+                                    <img src="img/gas-station.png" class="detail-catalog-gas">
+                                    <p class="detail-catalog-gas-text">90L</p> 
+                                </div>
+                                <div class="detail-car">
+                                    <img src="img/Car.png" class="detail-catalog-gas">
+                                    <p class="detail-catalog-car-text">Manual</p>
+                                </div>    
+                                <div class="detail-people">
+                                    <img src="img/profile-2user.png" class="detail-catalog-gas">
+                                    <p class="detail-catalog-profile-text">6 People</p>
+                                </div>     
+                            </div>
+                            <div class="detail-catalog-duoi">
+                                <div class="detail-catalog-price">
+                                    <p class="detail-catalog-price-chinh">$74.00/ <span class="detail-catalog-price-phu">day</span></p>
+                                </div>
+                                <a href="payment.html" class="detail-catalog-button">
+                                    <p class="detail-catalog-button-text">Rent Now</p>
+                                </a>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </section>
+        </main>
+        <!-------------footer-------------------->
+        <footer class="detail-footer">
+            <div class="detail-footer-tren">
+                <div class="detail-footer-logo">
+                    <p class="detail-footer-logo-text">MORENT</p>
+                    <p class="detail-footer-logo-describe">
+                        Our vision is to provide convenience and help increase your sales business.
+                    </p>
+                </div>
+
+                <div class="detail-about">
+                    <p class="detail-about-text">About</p>
+                    <div class="detail-about-describe-layout">
+                        <p class="detail-about-describe">How it works</p>
+                        <p class="detail-about-describe">Featured</p>
+                        <p class="detail-about-describe">Partnership</p>
+                        <p class="detail-about-describe">Bussiness Relation</p>
+                    </div>
+                </div>
+
+                <div class="detail-community">
+                    <p class="detail-about-text">Community</p>
+                    <div class="detail-about-describe-layout">
+                        <p class="detail-about-describe">Events</p>
+                        <p class="detail-about-describe">Blog</p>
+                        <p class="detail-about-describe">Podcast</p>
+                        <p class="detail-about-describe">Invite a friend</p>
+                    </div>
+                </div>
+
+                <div class="detail-socials">
+                    <p class="detail-about-text">Socials</p>
+                    <div class="detail-about-describe-layout">
+                       <p class="detail-about-describe">Discord</p>
+                        <p class="detail-about-describe">Instagram</p>
+                        <p class="detail-about-describe">Twitter</p>
+                        <p class="detail-about-describe">Facebook</p>
+                    </div>
+                </div>
+            </div>
+            <img src="img/detail-footer-line.png" class="detail-footer-line">
+
+            <div class="detail-footer-duoi">
+                <p class="detail-footer-duoi-copyright">©2022 MORENT. All rights reserved</p>
+                <div class="detail-footer-left">
+                    <p class="detail-footer-duoi-privacy">Privacy & Policy</p>
+                    <p class="detail-footer-duoi-terms">Terms & Condition</p>
+                </div>
+            </div>
+        </footer>
+        <script src="js/style.js"></script>
+    </div>
+</body>
+</html>
